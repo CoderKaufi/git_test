@@ -1,8 +1,47 @@
 {
   "started": "2026-11-13",
   "starting_cash": 10000,
-  "cash": 10000,
-  "positions": [],
+  "cash": 805.2,
+  "positions": [
+    {
+      "symbol": "MA",
+      "date": "2026-12-03",
+      "qty": 7,
+      "entry": 664.72,
+      "entry_time": "11:25",
+      "stop": 660.82,
+      "target": 672.52,
+      "risk_per_share": 3.9,
+      "max_loss": 27.3,
+      "opening_range": {
+        "high": 664.48,
+        "low": 657.16,
+        "minutes": 15
+      },
+      "timemachine_avg_R": 0.073,
+      "history_avg_R": -0.076,
+      "checked_through": "11:25"
+    },
+    {
+      "symbol": "SHOP",
+      "date": "2026-12-03",
+      "qty": 32,
+      "entry": 141.93,
+      "entry_time": "11:25",
+      "stop": 138.88,
+      "target": 148.03,
+      "risk_per_share": 3.05,
+      "max_loss": 97.6,
+      "opening_range": {
+        "high": 140.24,
+        "low": 137.53,
+        "minutes": 15
+      },
+      "timemachine_avg_R": 0.085,
+      "history_avg_R": -0.159,
+      "checked_through": "11:25"
+    }
+  ],
   "trades": [],
   "days": {
     "2026-11-13": {
@@ -71,7 +110,17 @@
       "reported": true,
       "sent": true
     },
-    "2026-12-02": {}
+    "2026-12-02": {},
+    "2026-12-03": {}
   },
-  "seen_triggers": {}
+  "seen_triggers": {
+    "2026-12-03": [
+      "MA@11:25 AM",
+      "JPM@11:10 AM",
+      "AMZN@11:10 AM",
+      "GOOGL@11:05 AM",
+      "COIN@11:00 AM",
+      "SHOP@10:55 AM"
+    ]
+  }
 }
